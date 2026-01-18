@@ -60,14 +60,14 @@ eero network list
 
 ## 📦 Dependencies
 
-This CLI uses [eero-client](https://github.com/fulviofreitas/eero-api) for API communication with Eero networks.
+This CLI uses [eero-api](https://github.com/fulviofreitas/eero-api) for API communication with Eero networks.
 
 ***
 
 ## 🔗 External Links
 
 *   [GitHub Repository](https://github.com/fulviofreitas/eeroctl)
-*   [eero-client Library](https://github.com/fulviofreitas/eero-api)
+*   [eero-api Library](https://github.com/fulviofreitas/eero-api)
 *   [Issue Tracker](https://github.com/fulviofreitas/eeroctl/issues)
 
 ***
